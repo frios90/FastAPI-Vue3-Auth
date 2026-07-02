@@ -2,8 +2,8 @@ backend/.env
 frontend/.env
 backend/.env.local
 frontend/.env.local
-backend/.env.*
-frontend/.env.*
+backend/.env
+frontend/.env
 
 # Backend
 backend/venv/
